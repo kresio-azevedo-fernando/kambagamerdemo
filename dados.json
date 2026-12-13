@@ -1,0 +1,339 @@
+{
+ "v": 1,
+ "loja": {
+  "whatsapp": "244937161397",
+  "instagram": "https://www.instagram.com/kambagamer",
+  "tiktok": "",
+  "facebook": "",
+  "endereco": "Loja 100% digital · Luanda, Angola",
+  "horario": "Segunda a domingo, 07:30 às 21:00",
+  "pagamentos": [
+   "Multicaixa Express",
+   "Transferência bancária",
+   "Pagamento na entrega"
+  ],
+  "entregas": [
+   "Entrega gratuita em todos os produtos físicos",
+   "Entregas em Luanda, pague na entrega"
+  ],
+  "nome": "Kamba Gamer",
+  "nif": "0000000000"
+ },
+ "promo": {
+  "ativa": true,
+  "titulo": "Promoção de Natal e Ano Novo",
+  "contador": true,
+  "fim": "2027-01-02T00:00:00",
+  "neve": true
+ },
+ "titulos": {
+  "categorias": "Explora por categoria",
+  "vendidos": "Mais vendidos",
+  "catalogo": "Catálogo completo"
+ },
+ "produtos": [
+  {
+   "id": "PS5-STD",
+   "n": "PlayStation 5 Standard",
+   "c": "consolas",
+   "p": 620000,
+   "d": 0,
+   "desc": "",
+   "img": "",
+   "st": 0,
+   "rv": 0,
+   "dp": []
+  },
+  {
+   "id": "PS5-SLIM",
+   "n": "PlayStation 5 Slim (Disco)",
+   "c": "consolas",
+   "p": 690000,
+   "d": 8,
+   "desc": "",
+   "img": "",
+   "st": 4.8,
+   "rv": 41,
+   "dp": [],
+   "o": 750000,
+   "promo": 1,
+   "b": "hot"
+  },
+  {
+   "id": "PS5-SLIM-D",
+   "n": "PlayStation 5 Slim Digital",
+   "c": "consolas",
+   "p": 610000,
+   "d": 8,
+   "desc": "",
+   "img": "",
+   "st": 0,
+   "rv": 0,
+   "dp": [],
+   "o": 660000,
+   "promo": 1
+  },
+  {
+   "id": "PS5-PRO",
+   "n": "PlayStation 5 Pro",
+   "c": "consolas",
+   "p": 1150000,
+   "d": 7,
+   "desc": "",
+   "img": "",
+   "st": 4.9,
+   "rv": 12,
+   "dp": [],
+   "o": 1230000,
+   "promo": 1,
+   "b": "novo"
+  },
+  {
+   "id": "JG-FC26",
+   "n": "EA Sports FC (PS5)",
+   "c": "jogos",
+   "p": 32000,
+   "d": 11,
+   "desc": "",
+   "img": "",
+   "st": 4.6,
+   "rv": 28,
+   "dp": [],
+   "o": 36000,
+   "promo": 1,
+   "b": "hot"
+  },
+  {
+   "id": "JG-GTA",
+   "n": "Grand Theft Auto (PS5)",
+   "c": "jogos",
+   "p": 35000,
+   "d": 0,
+   "desc": "",
+   "img": "",
+   "st": 0,
+   "rv": 0,
+   "dp": []
+  },
+  {
+   "id": "JG-TK8",
+   "n": "Tekken 8 (PS5)",
+   "c": "jogos",
+   "p": 34000,
+   "d": 13,
+   "desc": "",
+   "img": "",
+   "st": 0,
+   "rv": 0,
+   "dp": [],
+   "o": 39000,
+   "promo": 1
+  },
+  {
+   "id": "JG-SM2",
+   "n": "Marvel's Spider-Man 2 (PS5)",
+   "c": "jogos",
+   "p": 36000,
+   "d": 0,
+   "desc": "",
+   "img": "",
+   "st": 0,
+   "rv": 0,
+   "dp": []
+  },
+  {
+   "id": "JG-COD",
+   "n": "Call of Duty (PS5)",
+   "c": "jogos",
+   "p": 37000,
+   "d": 12,
+   "desc": "",
+   "img": "",
+   "st": 0,
+   "rv": 0,
+   "dp": [],
+   "o": 42000,
+   "promo": 1
+  },
+  {
+   "id": "JG-FC-PS4",
+   "n": "EA Sports FC (PS4)",
+   "c": "jogos",
+   "p": 24000,
+   "d": 0,
+   "desc": "",
+   "img": "",
+   "st": 0,
+   "rv": 0,
+   "dp": []
+  },
+  {
+   "id": "CM-DS",
+   "n": "Comando DualSense (PS5)",
+   "c": "comandos",
+   "p": 55000,
+   "d": 11,
+   "desc": "",
+   "img": "",
+   "st": 4.7,
+   "rv": 63,
+   "dp": [],
+   "o": 62000,
+   "promo": 1,
+   "b": "hot"
+  },
+  {
+   "id": "CM-PS4",
+   "n": "Comando DualShock 4 (PS4)",
+   "c": "comandos",
+   "p": 38000,
+   "d": 0,
+   "desc": "",
+   "img": "",
+   "st": 0,
+   "rv": 0,
+   "dp": []
+  },
+  {
+   "id": "CM-XPC",
+   "n": "Comando Xbox / PC",
+   "c": "comandos",
+   "p": 42000,
+   "d": 0,
+   "desc": "",
+   "img": "",
+   "st": 0,
+   "rv": 0,
+   "dp": []
+  },
+  {
+   "id": "AU-PULSE",
+   "n": "Auscultadores Pulse 3D",
+   "c": "audio",
+   "p": 79000,
+   "d": 10,
+   "desc": "",
+   "img": "",
+   "st": 4.5,
+   "rv": 19,
+   "dp": [],
+   "o": 88000,
+   "promo": 1
+  },
+  {
+   "id": "PORTAL",
+   "n": "PlayStation Portal",
+   "c": "outros",
+   "p": 135000,
+   "d": 9,
+   "desc": "",
+   "img": "",
+   "st": 0,
+   "rv": 0,
+   "dp": [],
+   "o": 148000,
+   "promo": 1,
+   "b": "novo"
+  },
+  {
+   "id": "VOLANTE",
+   "n": "Volante de Corrida",
+   "c": "outros",
+   "p": 180000,
+   "d": 0,
+   "desc": "",
+   "img": "",
+   "st": 0,
+   "rv": 0,
+   "dp": []
+  },
+  {
+   "id": "SSD-1TB",
+   "n": "SSD 1TB para consola",
+   "c": "outros",
+   "p": 85000,
+   "d": 0,
+   "desc": "",
+   "img": "",
+   "st": 0,
+   "rv": 0,
+   "dp": []
+  },
+  {
+   "id": "GC-10",
+   "n": "Gift Card PlayStation 10 USD",
+   "c": "giftcards",
+   "p": 15000,
+   "d": 0,
+   "desc": "",
+   "img": "",
+   "st": 0,
+   "rv": 0,
+   "dp": []
+  },
+  {
+   "id": "GC-25",
+   "n": "Gift Card PlayStation 25 USD",
+   "c": "giftcards",
+   "p": 36000,
+   "d": 0,
+   "desc": "",
+   "img": "",
+   "st": 0,
+   "rv": 0,
+   "dp": []
+  },
+  {
+   "id": "GC-50",
+   "n": "Gift Card PlayStation 50 USD",
+   "c": "giftcards",
+   "p": 70000,
+   "d": 7,
+   "desc": "",
+   "img": "",
+   "st": 0,
+   "rv": 0,
+   "dp": [],
+   "o": 75000,
+   "promo": 1
+  }
+ ],
+ "banners": [
+  {
+   "id": "PS5-SLIM",
+   "t": "Natal com PS5 Slim",
+   "s": "Leva a diversão para casa nesta quadra festiva.",
+   "g": "#0a5fb4,#101c30",
+   "img": ""
+  },
+  {
+   "id": "PS5-PRO",
+   "t": "PS5 Pro, o topo da gama",
+   "s": "Gráficos de outro nível. Entrega gratuita em casa.",
+   "g": "#0591ff,#0c2a4a",
+   "img": ""
+  },
+  {
+   "id": "CM-DS",
+   "t": "DualSense em promoção",
+   "s": "O comando que sentes na ponta dos dedos.",
+   "g": "#0b3d73,#262626",
+   "img": ""
+  },
+  {
+   "id": "JG-FC26",
+   "t": "Começa 2027 a marcar golos",
+   "s": "EA Sports FC com preço de Ano Novo.",
+   "g": "#0878d6,#1a1a1a",
+   "img": ""
+  }
+ ],
+ "maisVendidos": [
+  "PS5-SLIM",
+  "JG-FC26",
+  "CM-DS",
+  "JG-GTA",
+  "AU-PULSE",
+  "GC-25"
+ ]
+}

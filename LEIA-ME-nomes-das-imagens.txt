@@ -1,0 +1,70 @@
+PASTA imagens/ : nomes EXACTOS (no Netlify as maiúsculas contam). Se faltar uma imagem, o site usa um ícone minimalista no lugar.
+
+DIMENSÕES IDEAIS
+  Logos ............ PNG transparente, 800 x 520 px, recortado sem margens (mostra-se a 42 px de altura)
+  Banners do topo .. JPG, 1600 x 600 px (até ~300 KB). No telemóvel só se vê a faixa central: põe o motivo principal ao centro
+  Fotos produtos ... PNG transparente, QUADRADO 800 x 800 px, produto centrado com ~10% de margem (até ~150 KB)
+  Ícones categorias  PNG transparente, 256 x 256 px
+  Ícones dos títulos SVG (ideal, traço fino ~2 px, cor azul #0591ff) ou PNG 96 x 96 px. Mostram-se a 24 px
+  Imagem de partilha PNG/JPG 1200 x 630 px (og-image.jpg)
+
+LOGOS
+  logo-branca.png   (cabeçalho e ecrã de arranque)
+  logo-preta.png    (painel claro em 'Sobre')
+
+BANNERS DO TOPO (opcionais)
+  banner-1.jpg
+  banner-2.jpg
+  banner-3.jpg
+  banner-4.jpg
+
+ÍCONES DAS CATEGORIAS (opcionais)
+  cat-consolas.png
+  cat-jogos.png
+  cat-comandos.png
+  cat-audio.png
+  cat-outros.png
+  cat-giftcards.png
+
+ÍCONES DOS TÍTULOS (opcionais; sem ficheiro, o site usa o ícone minimalista embutido)
+  ico-categorias.svg
+  ico-natal.svg
+  ico-vendidos.svg
+  ico-catalogo.svg
+  ico-sobre.svg
+  ico-faq.svg
+  ico-entrega.svg
+  ico-atendimento.svg
+  ico-horario.svg
+  ico-giftcards.svg
+
+FOTOS DOS PRODUTOS (o nome é a REF)
+  PS5-STD.png
+  PS5-SLIM.png
+  PS5-SLIM-D.png
+  PS5-PRO.png
+  JG-FC26.png
+  JG-GTA.png
+  JG-TK8.png
+  JG-SM2.png
+  JG-COD.png
+  JG-FC-PS4.png
+  CM-DS.png
+  CM-PS4.png
+  CM-XPC.png
+  AU-PULSE.png
+  PORTAL.png
+  VOLANTE.png
+  SSD-1TB.png
+  GC-10.png
+  GC-25.png
+  GC-50.png
+
+COMO TROCAR OU RETIRAR OS ÍCONES DOS TÍTULOS
+  Trocar : coloca em imagens/ um ficheiro com o nome da lista (ex.: ico-natal.svg). Substitui o embutido sozinho.
+  Retirar: no código, em ICONES_SECCOES, muda o valor para 'nenhum' (ex.: natal:'nenhum').
+  Outro ficheiro: escreve o caminho (ex.: natal:'imagens/estrela.svg').
+  Extensão diferente (PNG)? Muda ICO_EXT para 'png'.
+NEVE: no código, NEVE=false desliga. Ela cai por cima de qualquer imagem dos carrosséis e pára sozinha no fim da campanha (PROMO_FIM).
+
+FICHEIROS DO SITE (na mesma pasta, ao lado da pasta imagens/): index.html (o catálogo) e legal.html (privacidade, termos e cookies).
